@@ -1,4 +1,4 @@
-# Database Model
+# Database Schema
 
 ## `Users`
 | column name        | data type      | details                   |
@@ -28,5 +28,15 @@
 | marijuana          | string         |                           |
 | kids               | array          |                           |
 | pets               | array          |                           |
+| gamelist           | array          |                           |
+| game_genres        | array          |                           |
+| platform           | array          |                           |
+| pref_gender        | number         |                           |
+| pref_distance      | number         |                           |
+| pref_age           | string         |                           |
+| pref_connections   | string         |                           |
 | profile_questions  | array          |                           |
+| liked              | array          |                           |
+| passed             | array          |                           |
+| blocked            | array          |                           |
 | date               | date           | required                  |
